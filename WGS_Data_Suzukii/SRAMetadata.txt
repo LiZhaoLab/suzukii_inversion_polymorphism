@@ -1,0 +1,237 @@
+Run	Collection_Date	geo_loc_name_country	geo_loc_name_country_continent	geo_loc_name											version	Sample Name	sequencing_lane	SRA Study	tissue
+SRR13964177	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH7	2	SRP310671	whole adult
+SRR13964178	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH6	2	SRP310671	whole adult
+SRR13964179	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH5	2	SRP310671	whole adult
+SRR13964180	7/22/16	USA	North America	"USA:Allegan\,MI"											1	AU4	6	SRP310671	whole adult
+SRR13964181	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH4	2	SRP310671	whole adult
+SRR13964182	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH3	2	SRP310671	whole adult
+SRR13964183	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH2	2	SRP310671	whole adult
+SRR13964184	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH1	2	SRP310671	whole adult
+SRR13964185	2016-08	USA	North America	"USA:Ontario county\,NY"											1	RP5	5	SRP310671	whole adult
+SRR13964186	2016-08	USA	North America	"USA:Ontario county\,NY"											1	RP4	5	SRP310671	whole adult
+SRR13964187	2016-08	USA	North America	"USA:Ontario county\,NY"											1	RP3	5	SRP310671	whole adult
+SRR13964188	2016-08	USA	North America	"USA:Ontario county\,NY"											1	RP2	5	SRP310671	whole adult
+SRR13964189	2016-08	USA	North America	"USA:Ontario county\,NY"											1	RP1	5	SRP310671	whole adult
+SRR13964190	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM8	3	SRP310671	whole adult
+SRR13964191	7/22/16	USA	North America	"USA:Allegan\,MI"											1	AU3	6	SRP310671	whole adult
+SRR13964192	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM7	3	SRP310671	whole adult
+SRR13964193	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM6	3	SRP310671	whole adult
+SRR13964194	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM5	3	SRP310671	whole adult
+SRR13964195	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM4	3	SRP310671	whole adult
+SRR13964196	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM3	3	SRP310671	whole adult
+SRR13964197	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM2	3	SRP310671	whole adult
+SRR13964198	2016-06	USA	North America	"USA:Piedmont\,NC"											1	PM1	3	SRP310671	whole adult
+SRR13964199	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX8	2	SRP310671	whole adult
+SRR13964200	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX7	2	SRP310671	whole adult
+SRR13964201	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX6	2	SRP310671	whole adult
+SRR13964202	7/22/16	USA	North America	"USA:Allegan\,MI"											1	AU2	6	SRP310671	whole adult
+SRR13964203	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX5	5	SRP310671	whole adult
+SRR13964204	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX4	5	SRP310671	whole adult
+SRR13964205	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX3	2	SRP310671	whole adult
+SRR13964206	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX2	2	SRP310671	whole adult
+SRR13964207	2016-06	USA	North America	"USA:Oxford\,NC"											1	OX1	2	SRP310671	whole adult
+SRR13964208	7/27/16	USA	North America	"USA:Ottawa\,MI"											1	OW5	6	SRP310671	whole adult
+SRR13964209	7/27/16	USA	North America	"USA:Ottawa\,MI"											1	OW4	6	SRP310671	whole adult
+SRR13964210	7/27/16	USA	North America	"USA:Ottawa\,MI"											1	OW3	6	SRP310671	whole adult
+SRR13964211	7/27/16	USA	North America	"USA:Ottawa\,MI"											1	OW2	6	SRP310671	whole adult
+SRR13964212	7/27/16	USA	North America	"USA:Ottawa\,MI"											1	OW1	6	SRP310671	whole adult
+SRR13964213	7/22/16	USA	North America	"USA:Allegan\,MI"											1	AU1	6	SRP310671	whole adult
+SRR13964214	2016-08-01/2016-09-01	USA	North America	"USA:Geneva\,New York"											1	NY5	7	SRP310671	whole adult
+SRR13964215	2016-08-01/2016-09-01	USA	North America	"USA:Geneva\,New York"											1	NY4	7	SRP310671	whole adult
+SRR13964216	2016-08-01/2016-09-01	USA	North America	"USA:Geneva\,New York"											1	NY3	7	SRP310671	whole adult
+SRR13964217	2016-08-01/2016-09-01	USA	North America	"USA:Geneva\,New York"											1	NY2	7	SRP310671	whole adult
+SRR13964218	2016-08-01/2016-09-01	USA	North America	"USA:Geneva\,New York"											1	NY1	7	SRP310671	whole adult
+SRR13964219	6/26/16	South Korea	Asia	South Korea:Namwon											1	NW5	4	SRP310671	whole adult
+SRR13964220	6/26/16	South Korea	Asia	South Korea:Namwon											1	NW4	4	SRP310671	whole adult
+SRR13964221	6/26/16	South Korea	Asia	South Korea:Namwon											1	NW3	4	SRP310671	whole adult
+SRR13964222	6/26/16	South Korea	Asia	South Korea:Namwon											1	NW2	4	SRP310671	whole adult
+SRR13964223	6/26/16	South Korea	Asia	South Korea:Namwon											1	NW1	4	SRP310671	whole adult
+SRR13964224	2016-07-18/2016-08-10	USA	North America	"USA:Alma research farm-Bacon county\,GA"											1	AR5	6	SRP310671	whole adult
+SRR13964225	8/18/16	USA	North America	"USA:Napavine\,WA"											1	NV5	8	SRP310671	whole adult
+SRR13964226	8/18/16	USA	North America	"USA:Napavine\,WA"											1	NV4	8	SRP310671	whole adult
+SRR13964227	8/18/16	USA	North America	"USA:Napavine\,WA"											1	NV3	8	SRP310671	whole adult
+SRR13964228	8/18/16	USA	North America	"USA:Napavine\,WA"											1	NV2	8	SRP310671	whole adult
+SRR13964229	8/18/16	USA	North America	"USA:Napavine\,WA"											1	NV1	8	SRP310671	whole adult
+SRR13964230	8/8/16	USA	North America	"USA:Traverse\,MI"											1	NM5	4	SRP310671	whole adult
+SRR13964231	8/8/16	USA	North America	"USA:Traverse\,MI"											1	NM4	4	SRP310671	whole adult
+SRR13964232	8/8/16	USA	North America	"USA:Traverse\,MI"											1	NM3	4	SRP310671	whole adult
+SRR13964233	8/8/16	USA	North America	"USA:Traverse\,MI"											1	NM2	4	SRP310671	whole adult
+SRR13964234	8/8/16	USA	North America	"USA:Traverse\,MI"											1	NM1	4	SRP310671	whole adult
+SRR13964235	2016-07-18/2016-08-10	USA	North America	"USA:Alma research farm-Bacon county\,GA"											1	AR4	6	SRP310671	whole adult
+SRR13964236	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR8	3	SRP310671	whole adult
+SRR13964237	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR7	3	SRP310671	whole adult
+SRR13964238	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR6	3	SRP310671	whole adult
+SRR13964239	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR5	3	SRP310671	whole adult
+SRR13964240	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR4	3	SRP310671	whole adult
+SRR13964241	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR3	3	SRP310671	whole adult
+SRR13964242	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR2	3	SRP310671	whole adult
+SRR13964243	2016-07	USA	North America	"USA:Mills River\,NC"											1	MR1	3	SRP310671	whole adult
+SRR13964244	2016-08-17/2016-08-29	USA	North America	"USA:Marrs Hill Rd-Union\,ME"											1	MH5	4	SRP310671	whole adult
+SRR13964245	2016-08-17/2016-08-29	USA	North America	"USA:Marrs Hill Rd-Union\,ME"											1	MH4	4	SRP310671	whole adult
+SRR13964246	2016-07-18/2016-08-10	USA	North America	"USA:Alma research farm-Bacon county\,GA"											1	AR3	6	SRP310671	whole adult
+SRR13964247	2016-08-17/2016-08-29	USA	North America	"USA:Marrs Hill Rd-Union\,ME"											1	MH3	4	SRP310671	whole adult
+SRR13964248	2016-08-17/2016-08-29	USA	North America	"USA:Marrs Hill Rd-Union\,ME"											1	MH2	4	SRP310671	whole adult
+SRR13964249	2016-08-17/2016-08-29	USA	North America	"USA:Marrs Hill Rd-Union\,ME"											1	MH1	4	SRP310671	whole adult
+SRR13964250	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS8	3	SRP310671	whole adult
+SRR13964251	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS7	3	SRP310671	whole adult
+SRR13964252	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS6	3	SRP310671	whole adult
+SRR13964253	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS5	3	SRP310671	whole adult
+SRR13964254	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS4	3	SRP310671	whole adult
+SRR13964255	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS3	3	SRP310671	whole adult
+SRR13964256	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS2	3	SRP310671	whole adult
+SRR13964257	2016-07-18/2016-08-10	USA	North America	"USA:Alma research farm-Bacon county\,GA"											1	AR2	6	SRP310671	whole adult
+SRR13964258	2016-06	USA	North America	"USA:Laurel Springs\,NC"											1	LS1	3	SRP310671	whole adult
+SRR13964259	8/18/16	USA	North America	"USA:Little Rock\,WA"											1	LR5	4	SRP310671	whole adult
+SRR13964260	8/18/16	USA	North America	"USA:Little Rock\,WA"											1	LR4	4	SRP310671	whole adult
+SRR13964261	8/18/16	USA	North America	"USA:Little Rock\,WA"											1	LR3	4	SRP310671	whole adult
+SRR13964262	8/18/16	USA	North America	"USA:Little Rock\,WA"											1	LR2	4	SRP310671	whole adult
+SRR13964263	8/18/16	USA	North America	"USA:Little Rock\,WA"											1	LR1	4	SRP310671	whole adult
+SRR13964264	7/21/16	USA	North America	"USA:Kent\,MI"											1	KS5	6	SRP310671	whole adult
+SRR13964265	7/21/16	USA	North America	"USA:Kent\,MI"											1	KS4	6	SRP310671	whole adult
+SRR13964266	7/21/16	USA	North America	"USA:Kent\,MI"											1	KS3	6	SRP310671	whole adult
+SRR13964031	7/21/16	USA	North America	"USA:Kent\,MI"											1	KS1	6	SRP310671	whole adult
+SRR13964032	7/21/16	USA	North America	"USA:Kent\,MI"											1	KS2	6	SRP310671	whole adult
+SRR13964033	8/1/16	China	Asia	"China:Kunming\,Yunnan"											1	KM5	4	SRP310671	whole adult
+SRR13964034	8/1/16	China	Asia	"China:Kunming\,Yunnan"											1	KM4	4	SRP310671	whole adult
+SRR13964035	8/1/16	China	Asia	"China:Kunming\,Yunnan"											1	KM3	4	SRP310671	whole adult
+SRR13964036	8/1/16	China	Asia	"China:Kunming\,Yunnan"											1	KM2	4	SRP310671	whole adult
+SRR13964037	8/1/16	China	Asia	"China:Kunming\,Yunnan"											1	KM1	4	SRP310671	whole adult
+SRR13964038	2002	Japan	Asia	Japan:Ehime											1	JP5	8	SRP310671	whole adult
+SRR13964039	2002	Japan	Asia	Japan:Ehime											1	JP4	8	SRP310671	whole adult
+SRR13964040	2002	Japan	Asia	Japan:Ehime											1	JP3	8	SRP310671	whole adult
+SRR13964041	2002	Japan	Asia	Japan:Ehime											1	JP2	8	SRP310671	whole adult
+SRR13964042	2016-07-18/2016-08-10	USA	North America	"USA:Wade Lane\, Alma\,Bacon county\,GA"											1	AL5	7	SRP310671	whole adult
+SRR13964043	2002	Japan	Asia	Japan:Ehime											1	JP1	8	SRP310671	whole adult
+SRR13964044	2014-09/2014-12	Italy	Europe	"Italy:Trento\,Pergine Valsugana"											1	IT5	7	SRP310671	whole adult
+SRR13964045	2014-09/2014-12	Italy	Europe	"Italy:Trento\,Pergine Valsugana"											1	IT4	7	SRP310671	whole adult
+SRR13964046	2014-09/2014-12	Italy	Europe	"Italy:Trento\,Pergine Valsugana"											1	IT3	7	SRP310671	whole adult
+SRR13964047	2014-09/2014-12	Italy	Europe	"Italy:Trento\,Pergine Valsugana"											1	IT2	7	SRP310671	whole adult
+SRR13964048	2014-09/2014-12	Italy	Europe	"Italy:Trento\,Pergine Valsugana"											1	IT1	7	SRP310671	whole adult
+SRR13964049	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR7	8	SRP310671	whole adult
+SRR13964050	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR6	8	SRP310671	whole adult
+SRR13964051	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR5	8	SRP310671	whole adult
+SRR13964052	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR4	8	SRP310671	whole adult
+SRR13964053	2016-07-18/2016-08-10	USA	North America	"USA:Wade Lane\, Alma\,Bacon county\,GA"											1	AL4	7	SRP310671	whole adult
+SRR13964054	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR3	8	SRP310671	whole adult
+SRR13964055	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR2	8	SRP310671	whole adult
+SRR13964056	2016-06	Ireland	Europe	Ireland:North Dublin											1	IR1	8	SRP310671	whole adult
+SRR13964057	2009-02	USA	North America	"USA:Oahu\,HI"											1	HW5	7	SRP310671	whole adult
+SRR13964058	2009-02	USA	North America	"USA:Oahu\,HI"											1	HW4	7	SRP310671	whole adult
+SRR13964059	2009-02	USA	North America	"USA:Oahu\,HI"											1	HW3	7	SRP310671	whole adult
+SRR13964060	2009-02	USA	North America	"USA:Oahu\,HI"											1	HW2	7	SRP310671	whole adult
+SRR13964061	2009-02	USA	North America	"USA:Oahu\,HI"											1	HW1	7	SRP310671	whole adult
+SRR13964062	8/18/16	USA	North America	"USA:Banks\,OR"											1	FG5	7	SRP310671	whole adult
+SRR13964063	8/18/16	USA	North America	"USA:Banks\,OR"											1	FG4	7	SRP310671	whole adult
+SRR13964064	2016-07-18/2016-08-10	USA	North America	"USA:Wade Lane\, Alma\,Bacon county\,GA"											1	AL3	7	SRP310671	whole adult
+SRR13964065	8/18/16	USA	North America	"USA:Banks\,OR"											1	FG3	7	SRP310671	whole adult
+SRR13964066	8/18/16	USA	North America	"USA:Banks\,OR"											1	FG2	7	SRP310671	whole adult
+SRR13964067	8/18/16	USA	North America	"USA:Banks\,OR"											1	FG1	7	SRP310671	whole adult
+SRR13964068	7/14/16	China	Asia	China:Dandeong											1	DD4	8	SRP310671	whole adult
+SRR13964069	7/14/16	China	Asia	China:Dandeong											1	DD3	8	SRP310671	whole adult
+SRR13964070	7/14/16	China	Asia	China:Dandeong											1	DD2	8	SRP310671	whole adult
+SRR13964071	7/14/16	China	Asia	China:Dandeong											1	DD1	8	SRP310671	whole adult
+SRR13964072	2017-07	USA	North America	"USA:Davis\,CA"											1	DA5	8	SRP310671	whole adult
+SRR13964073	2017-07	USA	North America	"USA:Davis\,CA"											1	DA4	8	SRP310671	whole adult
+SRR13964074	2017-07	USA	North America	"USA:Davis\,CA"											1	DA3	8	SRP310671	whole adult
+SRR13964075	2016-07-18/2016-08-10	USA	North America	"USA:Wade Lane\, Alma\,Bacon county\,GA"											1	AL2	7	SRP310671	whole adult
+SRR13964076	2017-07	USA	North America	"USA:Davis\,CA"											1	DA2	8	SRP310671	whole adult
+SRR13964077	2016-07-18/2016-08-10	USA	North America	"USA:Alma research farm-Bacon county\,GA"											1	AR1	6	SRP310671	whole adult
+SRR13964078	8/2/16	USA	North America	"USA:Allegan\,MI"											1	AB2	5	SRP310671	whole adult
+SRR13964079	8/2/16	USA	North America	"USA:Allegan\,MI"											1	AB1	5	SRP310671	whole adult
+SRR13964080	2017-07	USA	North America	"USA:Davis\,CA"											1	DA1	8	SRP310671	whole adult
+SRR13964081	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT8	2	SRP310671	whole adult
+SRR13964082	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT7	2	SRP310671	whole adult
+SRR13964083	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT6	2	SRP310671	whole adult
+SRR13964084	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT5	5	SRP310671	whole adult
+SRR13964085	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT3	2	SRP310671	whole adult
+SRR13964086	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT2	2	SRP310671	whole adult
+SRR13964087	2016-05	USA	North America	"USA:Clayton\,NC"											1	CT1	2	SRP310671	whole adult
+SRR13964088	2016-07-18/2016-08-10	USA	North America	"USA:Wade Lane\, Alma\,Bacon county\,GA"											1	AL1	7	SRP310671	whole adult
+SRR13964089	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH8	3	SRP310671	whole adult
+SRR13964090	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH7	3	SRP310671	whole adult
+SRR13964091	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH6	3	SRP310671	whole adult
+SRR13964092	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH5	3	SRP310671	whole adult
+SRR13964093	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH4	2	SRP310671	whole adult
+SRR13964094	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH3	2	SRP310671	whole adult
+SRR13964095	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH2	2	SRP310671	whole adult
+SRR13964096	2016-06	USA	North America	"USA:Castle Hayne\,NC"											1	CH1	2	SRP310671	whole adult
+SRR13964097	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF8	3	SRP310671	whole adult
+SRR13964098	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF7	3	SRP310671	whole adult
+SRR13964099	8/2/16	USA	North America	"USA:Allegan\,MI"											1	AB5	5	SRP310671	whole adult
+SRR13964100	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF6	3	SRP310671	whole adult
+SRR13964101	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF5	3	SRP310671	whole adult
+SRR13964102	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF4	3	SRP310671	whole adult
+SRR13964103	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF3	3	SRP310671	whole adult
+SRR13964104	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF2	3	SRP310671	whole adult
+SRR13964105	2016-07	USA	North America	"USA:Cherry Farm\,NC"											1	CF1	3	SRP310671	whole adult
+SRR13964106	2015-01	Brazil	South America	"Brazil:Pelotas\,Rio Grande Do Sul"											1	BZ5	7	SRP310671	whole adult
+SRR13964107	2015-01	Brazil	South America	"Brazil:Pelotas\,Rio Grande Do Sul"											1	BZ4	7	SRP310671	whole adult
+SRR13964108	2015-01	Brazil	South America	"Brazil:Pelotas\,Rio Grande Do Sul"											1	BZ3	7	SRP310671	whole adult
+SRR13964109	2015-01	Brazil	South America	"Brazil:Pelotas\,Rio Grande Do Sul"											1	BZ2	7	SRP310671	whole adult
+SRR13964110	8/2/16	USA	North America	"USA:Allegan\,MI"											1	AB4	5	SRP310671	whole adult
+SRR13964111	2015-01	Brazil	South America	"Brazil:Pelotas\,Rio Grande Do Sul"											1	BZ1	7	SRP310671	whole adult
+SRR13964112	8/19/16	USA	North America	"USA:Olympia\,WA"											1	BL5	4	SRP310671	whole adult
+SRR13964113	8/19/16	USA	North America	"USA:Olympia\,WA"											1	BL4	4	SRP310671	whole adult
+SRR13964114	8/19/16	USA	North America	"USA:Olympia\,WA"											1	BL3	4	SRP310671	whole adult
+SRR13964115	8/19/16	USA	North America	"USA:Olympia\,WA"											1	BL2	5	SRP310671	whole adult
+SRR13964116	8/19/16	USA	North America	"USA:Olympia\,WA"											1	BL1	4	SRP310671	whole adult
+SRR13964117	7/15/16	USA	North America	"USA:Watsonville\,CA"											1	WV5	4	SRP310671	whole adult
+SRR13964118	7/15/16	USA	North America	"USA:Watsonville\,CA"											1	WV4	4	SRP310671	whole adult
+SRR13964119	7/15/16	USA	North America	"USA:Watsonville\,CA"											1	WV3	4	SRP310671	whole adult
+SRR13964120	7/15/16	USA	North America	"USA:Watsonville\,CA"											1	WV2	4	SRP310671	whole adult
+SRR13964121	7/15/16	USA	North America	"USA:Watsonville\,CA"											1	WV1	4	SRP310671	whole adult
+SRR13964122	8/19/16	USA	North America	"USA:Willamette Park-Corvallis\,OR"											1	WP5	7	SRP310671	whole adult
+SRR13964123	8/19/16	USA	North America	"USA:Willamette Park-Corvallis\,OR"											1	WP4	7	SRP310671	whole adult
+SRR13964124	2016-07-18/2016-08-10	USA	North America	"USA:Bazley Dole Farm\,Appling county\,GA"											1	BD5	8	SRP310671	whole adult
+SRR13964125	8/19/16	USA	North America	"USA:Willamette Park-Corvallis\,OR"											1	WP3	7	SRP310671	whole adult
+SRR13964126	8/19/16	USA	North America	"USA:Willamette Park-Corvallis\,OR"											1	WP2	7	SRP310671	whole adult
+SRR13964127	8/19/16	USA	North America	"USA:Willamette Park-Corvallis\,OR"											1	WP1	7	SRP310671	whole adult
+SRR13964128	2017-07	USA	North America	"USA:Watsonville\,CA"											1	WA5	8	SRP310671	whole adult
+SRR13964129	2017-07	USA	North America	"USA:Watsonville\,CA"											1	WA4	8	SRP310671	whole adult
+SRR13964130	2017-07	USA	North America	"USA:Watsonville\,CA"											1	WA3	8	SRP310671	whole adult
+SRR13964131	2017-07	USA	North America	"USA:Watsonville\,CA"											1	WA2	8	SRP310671	whole adult
+SRR13964132	2017-07	USA	North America	"USA:Watsonville\,CA"											1	WA1	8	SRP310671	whole adult
+SRR13964133	8/2/16	USA	North America	"USA:Van Buren\,MI"											1	VB5	6	SRP310671	whole adult
+SRR13964134	8/2/16	USA	North America	"USA:Van Buren\,MI"											1	VB4	6	SRP310671	whole adult
+SRR13964135	2016-07-18/2016-08-10	USA	North America	"USA:Bazley Dole Farm\,Appling county\,GA"											1	BD4	8	SRP310671	whole adult
+SRR13964136	8/2/16	USA	North America	"USA:Van Buren\,MI"											1	VB3	6	SRP310671	whole adult
+SRR13964137	8/2/16	USA	North America	"USA:Van Buren\,MI"											1	VB2	6	SRP310671	whole adult
+SRR13964138	8/2/16	USA	North America	"USA:Van Buren\,MI"											1	VB1	6	SRP310671	whole adult
+SRR13964139	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW8	2	SRP310671	whole adult
+SRR13964140	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW7	2	SRP310671	whole adult
+SRR13964141	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW6	2	SRP310671	whole adult
+SRR13964142	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW5	2	SRP310671	whole adult
+SRR13964143	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW4	2	SRP310671	whole adult
+SRR13964144	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW3	2	SRP310671	whole adult
+SRR13964145	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW2	2	SRP310671	whole adult
+SRR13964146	2016-07-18/2016-08-10	USA	North America	"USA:Bazley Dole Farm\,Appling county\,GA"											1	BD3	8	SRP310671	whole adult
+SRR13964147	2016-05	USA	North America	"USA:Virginia Beach\,VA"											1	TW1	2	SRP310671	whole adult
+SRR13964148	8/2/16	USA	North America	"USA:53rd Street-Corvallis\,OR"											1	ST5	7	SRP310671	whole adult
+SRR13964149	8/2/16	USA	North America	"USA:53rd Street-Corvallis\,OR"											1	ST4	7	SRP310671	whole adult
+SRR13964150	8/2/16	USA	North America	"USA:53rd Street-Corvallis\,OR"											1	ST3	7	SRP310671	whole adult
+SRR13964151	8/2/16	USA	North America	"USA:53rd Street-Corvallis\,OR"											1	ST2	7	SRP310671	whole adult
+SRR13964152	8/2/16	USA	North America	"USA:53rd Street-Corvallis\,OR"											1	ST1	7	SRP310671	whole adult
+SRR13964153	2016-08-17/2016-08-29	USA	North America	"USA:Sidelinger Road\,Union\,ME"											1	SR5	5	SRP310671	whole adult
+SRR13964154	2016-08-17/2016-08-29	USA	North America	"USA:Sidelinger Road\,Union\,ME"											1	SR4	5	SRP310671	whole adult
+SRR13964155	2016-08-17/2016-08-29	USA	North America	"USA:Sidelinger Road\,Union\,ME"											1	SR3	5	SRP310671	whole adult
+SRR13964156	2016-08-17/2016-08-29	USA	North America	"USA:Sidelinger Road\,Union\,ME"											1	SR2	5	SRP310671	whole adult
+SRR13964157	2016-07-18/2016-08-10	USA	North America	"USA:Bazley Dole Farm\,Appling county\,GA"											1	BD2	8	SRP310671	whole adult
+SRR13964158	8/2/16	USA	North America	"USA:Allegan\,MI"											1	AB3	5	SRP310671	whole adult
+SRR13964159	2016-08-17/2016-08-29	USA	North America	"USA:Sidelinger Road\,Union\,ME"											1	SR1	5	SRP310671	whole adult
+SRR13964160	2016-08	USA	North America	"USA:Ontario county\,NY"											1	SQ5	5	SRP310671	whole adult
+SRR13964161	2016-08	USA	North America	"USA:Ontario county\,NY"											1	SQ4	5	SRP310671	whole adult
+SRR13964162	2016-08	USA	North America	"USA:Ontario county\,NY"											1	SQ3	5	SRP310671	whole adult
+SRR13964163	2016-08	USA	North America	"USA:Ontario county\,NY"											1	SQ2	5	SRP310671	whole adult
+SRR13964164	2016-08	USA	North America	"USA:Ontario county\,NY"											1	SQ1	5	SRP310671	whole adult
+SRR13964165	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN9	8	SRP310671	whole adult
+SRR13964166	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN8	8	SRP310671	whole adult
+SRR13964167	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN7	8	SRP310671	whole adult
+SRR13964168	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN6	8	SRP310671	whole adult
+SRR13964169	7/22/16	USA	North America	"USA:Allegan\,MI"											1	AU5	6	SRP310671	whole adult
+SRR13964170	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN5	4	SRP310671	whole adult
+SRR13964171	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN4	4	SRP310671	whole adult
+SRR13964172	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN3	4	SRP310671	whole adult
+SRR13964173	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN2	4	SRP310671	whole adult
+SRR13964174	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN10	8	SRP310671	whole adult
+SRR13964175	6/27/16	South Korea	Asia	South Korea:Sancheong											1	SN1	4	SRP310671	whole adult
+SRR13964176	2016-06	USA	North America	"USA:Sandhills\,NC"											1	SH8	2	SRP310671	whole adult
