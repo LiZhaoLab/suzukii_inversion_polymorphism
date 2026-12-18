@@ -1,0 +1,237 @@
+run_accession	sample_accession	sample_alias	sample_title	base_count	read_count	instrument_model	library_layout	library_strategy	sex	country	collection_date	scientific_name	nominal_length
+SRR13964035	SAMN18101288	KM3	Invertebrate sample from Drosophila sp. (in: flies)	5065283100	16884277	Illumina HiSeq 4000	PAIRED	WGS		China:Kunming,Yunnan	2016-08-01	Drosophila sp. (in: flies)	
+SRR13964040	SAMN18101273	JP3	Invertebrate sample from Drosophila suzukii	3600708300	12002361	Illumina HiSeq 4000	PAIRED	WGS		Japan:Ehime	2002	Drosophila suzukii	
+SRR13964042	SAMN18101223	AL5	Invertebrate sample from Drosophila suzukii	1714940400	8574702	Illumina HiSeq 4000	PAIRED	WGS		USA:Wade Lane, Alma,Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964045	SAMN18101411	IT4	Invertebrate sample from Drosophila suzukii	2057256600	10286283	Illumina HiSeq 4000	PAIRED	WGS		Italy:Trento,Pergine Valsugana	2014-09/2014-12	Drosophila suzukii	
+SRR13964061	SAMN18101334	HW1	Invertebrate sample from Drosophila suzukii	2146892400	10734462	Illumina HiSeq 4000	PAIRED	WGS		USA:Oahu,HI	2009-02	Drosophila suzukii	
+SRR13964081	SAMN18101260	CT8	Invertebrate sample from Drosophila suzukii	2980323300	9934411	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964086	SAMN18101255	CT2	Invertebrate sample from Drosophila suzukii	3771093300	12570311	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964087	SAMN18101254	CT1	Invertebrate sample from Drosophila suzukii	3900836100	13002787	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964091	SAMN18101243	CH6	Invertebrate sample from Drosophila suzukii	3406369500	11354565	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964102	SAMN18101249	CF4	Invertebrate sample from Drosophila suzukii	5266138800	17553796	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964103	SAMN18101248	CF3	Invertebrate sample from Drosophila suzukii	5469306300	18231021	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964109	SAMN18101368	BZ2	Invertebrate sample from Drosophila suzukii	2035588600	10177943	Illumina HiSeq 4000	PAIRED	WGS		Brazil:Pelotas,Rio Grande Do Sul	2015-01	Drosophila suzukii	
+SRR13964110	SAMN18101212	AB4	Invertebrate sample from Drosophila suzukii	3704535000	12348450	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-08-02	Drosophila suzukii	
+SRR13964111	SAMN18101367	BZ1	Invertebrate sample from Drosophila suzukii	1979068600	9895343	Illumina HiSeq 4000	PAIRED	WGS		Brazil:Pelotas,Rio Grande Do Sul	2015-01	Drosophila suzukii	
+SRR13964112	SAMN18101342	BL5	Invertebrate sample from Drosophila suzukii	2880535500	9601785	Illumina HiSeq 4000	PAIRED	WGS		USA:Olympia,WA	2016-08-19	Drosophila suzukii	
+SRR13964114	SAMN18101340	BL3	Invertebrate sample from Drosophila suzukii	3568401300	11894671	Illumina HiSeq 4000	PAIRED	WGS		USA:Olympia,WA	2016-08-19	Drosophila suzukii	
+SRR13964119	SAMN18101428	WV3	Invertebrate sample from Drosophila suzukii	3568878300	11896261	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2016-07-15	Drosophila suzukii	
+SRR13964123	SAMN18101439	WP4	Invertebrate sample from Drosophila suzukii	3007936200	15039681	Illumina HiSeq 4000	PAIRED	WGS		USA:Willamette Park-Corvallis,OR	2016-08-19	Drosophila suzukii	
+SRR13964130	SAMN18101433	WA3	Invertebrate sample from Drosophila sp. (in: flies)	3016902300	10056341	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2017-07	Drosophila sp. (in: flies)	
+SRR13964134	SAMN18101416	VB4	Invertebrate sample from Drosophila suzukii	2072412900	6908043	Illumina HiSeq 4000	PAIRED	WGS		USA:Van Buren,MI	2016-08-02	Drosophila suzukii	
+SRR13964137	SAMN18101414	VB2	Invertebrate sample from Drosophila suzukii	2417948100	8059827	Illumina HiSeq 4000	PAIRED	WGS		USA:Van Buren,MI	2016-08-02	Drosophila suzukii	
+SRR13964139	SAMN18101425	TW8	Invertebrate sample from Drosophila suzukii	5459232300	18197441	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964140	SAMN18101424	TW7	Invertebrate sample from Drosophila suzukii	4368330000	14561100	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964142	SAMN18101422	TW5	Invertebrate sample from Drosophila suzukii	4598784600	15329282	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964147	SAMN18101418	TW1	Invertebrate sample from Drosophila suzukii	4275537600	14251792	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964149	SAMN18101207	ST4	Invertebrate sample from Drosophila suzukii	1179559200	5897796	Illumina HiSeq 4000	PAIRED	WGS		USA:53rd Street-Corvallis,OR	2016-08-02	Drosophila suzukii	
+SRR13964151	SAMN18101205	ST2	Invertebrate sample from Drosophila suzukii	3888942400	19444712	Illumina HiSeq 4000	PAIRED	WGS		USA:53rd Street-Corvallis,OR	2016-08-02	Drosophila suzukii	
+SRR13964156	SAMN18101399	SR2	Invertebrate sample from Drosophila suzukii	2913007200	9710024	Illumina HiSeq 4000	PAIRED	WGS		USA:Sidelinger Road,Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964165	SAMN18101388	SN9	Invertebrate sample from Drosophila suzukii	894483900	2981613	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964176	SAMN18101397	SH8	Invertebrate sample from Drosophila suzukii	4753623600	15845412	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964177	SAMN18101396	SH7	Invertebrate sample from Drosophila suzukii	4860423300	16201411	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964185	SAMN18101348	RP5	Invertebrate sample from Drosophila suzukii	4234022400	14113408	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964187	SAMN18101346	RP3	Invertebrate sample from Drosophila suzukii	3935267100	13117557	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964195	SAMN18101375	PM4	Invertebrate sample from Drosophila suzukii	4272437400	14241458	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964198	SAMN18101372	PM1	Invertebrate sample from Drosophila suzukii	5954439600	19848132	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964202	SAMN18101215	AU2	Invertebrate sample from Drosophila suzukii	3147525000	10491750	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-07-22	Drosophila suzukii	
+SRR13964203	SAMN18101366	OX5	Invertebrate sample from Drosophila suzukii	2975307300	9917691	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964207	SAMN18101359	OX1	Invertebrate sample from Drosophila suzukii	3627583800	12091946	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964208	SAMN18101358	OW5	Invertebrate sample from Drosophila suzukii	2128489800	7094966	Illumina HiSeq 4000	PAIRED	WGS		USA:Ottawa,MI	2016-07-27	Drosophila suzukii	
+SRR13964218	SAMN18101276	NY1	Invertebrate sample from Drosophila suzukii	2285722400	11428612	Illumina HiSeq 4000	PAIRED	WGS		USA:Geneva,New York	2016-08-01/2016-09-01	Drosophila suzukii	
+SRR13964236	SAMN18101316	MR8	Invertebrate sample from Drosophila suzukii	2719447200	9064824	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964250	SAMN18101298	LS8	Invertebrate sample from Drosophila suzukii	4760855400	15869518	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964251	SAMN18101297	LS7	Invertebrate sample from Drosophila suzukii	3916594500	13055315	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964261	SAMN18101301	LR3	Invertebrate sample from Drosophila suzukii	2746529700	9155099	Illumina HiSeq 4000	PAIRED	WGS		USA:Little Rock,WA	2016-08-18	Drosophila suzukii	
+SRR13964034	SAMN18101289	KM4	Invertebrate sample from Drosophila sp. (in: flies)	2212225800	7374086	Illumina HiSeq 4000	PAIRED	WGS		China:Kunming,Yunnan	2016-08-01	Drosophila sp. (in: flies)	
+SRR13964036	SAMN18101287	KM2	Invertebrate sample from Drosophila sp. (in: flies)	2213587200	7378624	Illumina HiSeq 4000	PAIRED	WGS		China:Kunming,Yunnan	2016-08-01	Drosophila sp. (in: flies)	
+SRR13964039	SAMN18101274	JP4	Invertebrate sample from Drosophila suzukii	2804135700	9347119	Illumina HiSeq 4000	PAIRED	WGS		Japan:Ehime	2002	Drosophila suzukii	
+SRR13964041	SAMN18101272	JP2	Invertebrate sample from Drosophila suzukii	2685179100	8950597	Illumina HiSeq 4000	PAIRED	WGS		Japan:Ehime	2002	Drosophila suzukii	
+SRR13964046	SAMN18101410	IT3	Invertebrate sample from Drosophila suzukii	1142747000	5713735	Illumina HiSeq 4000	PAIRED	WGS		Italy:Trento,Pergine Valsugana	2014-09/2014-12	Drosophila suzukii	
+SRR13964048	SAMN18101408	IT1	Invertebrate sample from Drosophila suzukii	1899246400	9496232	Illumina HiSeq 4000	PAIRED	WGS		Italy:Trento,Pergine Valsugana	2014-09/2014-12	Drosophila suzukii	
+SRR13964051	SAMN18101331	IR5	Invertebrate sample from Drosophila suzukii	2632704000	8775680	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964052	SAMN18101330	IR4	Invertebrate sample from Drosophila suzukii	2258843400	7529478	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964056	SAMN18101327	IR1	Invertebrate sample from Drosophila suzukii	2216470200	7388234	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964058	SAMN18101337	HW4	Invertebrate sample from Drosophila suzukii	2174688400	10873442	Illumina HiSeq 4000	PAIRED	WGS		USA:Oahu,HI	2009-02	Drosophila suzukii	
+SRR13964067	SAMN18101233	FG1	Invertebrate sample from Drosophila suzukii	1548233400	7741167	Illumina HiSeq 4000	PAIRED	WGS		USA:Banks,OR	2016-08-18	Drosophila suzukii	
+SRR13964069	SAMN18101264	DD3	Invertebrate sample from Drosophila sp. (in: flies)	564827700	1882759	Illumina HiSeq 4000	PAIRED	WGS		China:Dandeong	2016-07-14	Drosophila sp. (in: flies)	
+SRR13964070	SAMN18101263	DD2	Invertebrate sample from Drosophila sp. (in: flies)	1228768500	4095895	Illumina HiSeq 4000	PAIRED	WGS		China:Dandeong	2016-07-14	Drosophila sp. (in: flies)	
+SRR13964079	SAMN18101209	AB1	Invertebrate sample from Drosophila suzukii	3475157400	11583858	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-08-02	Drosophila suzukii	
+SRR13964082	SAMN18101259	CT7	Invertebrate sample from Drosophila suzukii	4539108000	15130360	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964085	SAMN18101256	CT3	Invertebrate sample from Drosophila suzukii	4204902300	14016341	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964090	SAMN18101244	CH7	Invertebrate sample from Drosophila suzukii	3228688500	10762295	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964096	SAMN18101238	CH1	Invertebrate sample from Drosophila suzukii	4731248100	15770827	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964104	SAMN18101247	CF2	Invertebrate sample from Drosophila suzukii	4526590800	15088636	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964113	SAMN18101341	BL4	Invertebrate sample from Drosophila suzukii	3136712400	10455708	Illumina HiSeq 4000	PAIRED	WGS		USA:Olympia,WA	2016-08-19	Drosophila suzukii	
+SRR13964118	SAMN18101429	WV4	Invertebrate sample from Drosophila suzukii	3216011100	10720037	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2016-07-15	Drosophila suzukii	
+SRR13964141	SAMN18101423	TW6	Invertebrate sample from Drosophila suzukii	4666827900	15556093	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964152	SAMN18101204	ST1	Invertebrate sample from Drosophila suzukii	2465783000	12328915	Illumina HiSeq 4000	PAIRED	WGS		USA:53rd Street-Corvallis,OR	2016-08-02	Drosophila suzukii	
+SRR13964164	SAMN18101349	SQ1	Invertebrate sample from Drosophila suzukii	3924232500	13080775	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964166	SAMN18101387	SN8	Invertebrate sample from Drosophila suzukii	971318700	3237729	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964173	SAMN18101381	SN2	Invertebrate sample from Drosophila suzukii	3536024100	11786747	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964181	SAMN18101393	SH4	Invertebrate sample from Drosophila suzukii	3737618100	12458727	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964186	SAMN18101347	RP4	Invertebrate sample from Drosophila suzukii	3245976900	10819923	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964191	SAMN18101216	AU3	Invertebrate sample from Drosophila suzukii	3690368700	12301229	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-07-22	Drosophila suzukii	
+SRR13964196	SAMN18101374	PM3	Invertebrate sample from Drosophila suzukii	4178923500	13929745	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964197	SAMN18101373	PM2	Invertebrate sample from Drosophila suzukii	5477343600	18257812	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964205	SAMN18101361	OX3	Invertebrate sample from Drosophila suzukii	4097602500	13658675	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964222	SAMN18101318	NW2	Invertebrate sample from Drosophila sp. (in: flies)	3134778000	10449260	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Namwon	2016-06-26	Drosophila sp. (in: flies)	
+SRR13964225	SAMN18101326	NV5	Invertebrate sample from Drosophila suzukii	2361819600	7872732	Illumina HiSeq 4000	PAIRED	WGS		USA:Napavine,WA	2016-08-18	Drosophila suzukii	
+SRR13964232	SAMN18101405	NM3	Invertebrate sample from Drosophila suzukii	3371871000	11239570	Illumina HiSeq 4000	PAIRED	WGS		USA:Traverse,MI	2016-08-08	Drosophila suzukii	
+SRR13964238	SAMN18101314	MR6	Invertebrate sample from Drosophila suzukii	2918786400	9729288	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964239	SAMN18101313	MR5	Invertebrate sample from Drosophila suzukii	3248667600	10828892	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964240	SAMN18101312	MR4	Invertebrate sample from Drosophila suzukii	3545681400	11818938	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964246	SAMN18101226	AR3	Invertebrate sample from Drosophila suzukii	2321748300	7739161	Illumina HiSeq 4000	PAIRED	WGS		USA:Alma research farm-Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964247	SAMN18101306	MH3	Invertebrate sample from Drosophila suzukii	3368993700	11229979	Illumina HiSeq 4000	PAIRED	WGS		USA:Marrs Hill Rd-Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964259	SAMN18101303	LR5	Invertebrate sample from Drosophila suzukii	2906979300	9689931	Illumina HiSeq 4000	PAIRED	WGS		USA:Little Rock,WA	2016-08-18	Drosophila suzukii	
+SRR13964264	SAMN18101285	KS5	Invertebrate sample from Drosophila suzukii	3583356600	11944522	Illumina HiSeq 4000	PAIRED	WGS		USA:Kent,MI	2016-07-21	Drosophila suzukii	
+SRR13964265	SAMN18101284	KS4	Invertebrate sample from Drosophila suzukii	3583692900	11945643	Illumina HiSeq 4000	PAIRED	WGS		USA:Kent,MI	2016-07-21	Drosophila suzukii	
+SRR13964032	SAMN18101282	KS2	Invertebrate sample from Drosophila suzukii	2686916100	8956387	Illumina HiSeq 4000	PAIRED	WGS		USA:Kent,MI	2016-07-21	Drosophila suzukii	
+SRR13964053	SAMN18101222	AL4	Invertebrate sample from Drosophila suzukii	2601162400	13005812	Illumina HiSeq 4000	PAIRED	WGS		USA:Wade Lane, Alma,Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964060	SAMN18101335	HW2	Invertebrate sample from Drosophila suzukii	2255798200	11278991	Illumina HiSeq 4000	PAIRED	WGS		USA:Oahu,HI	2009-02	Drosophila suzukii	
+SRR13964062	SAMN18101237	FG5	Invertebrate sample from Drosophila suzukii	1278818800	6394094	Illumina HiSeq 4000	PAIRED	WGS		USA:Banks,OR	2016-08-18	Drosophila suzukii	
+SRR13964065	SAMN18101235	FG3	Invertebrate sample from Drosophila suzukii	1227471200	6137356	Illumina HiSeq 4000	PAIRED	WGS		USA:Banks,OR	2016-08-18	Drosophila suzukii	
+SRR13964066	SAMN18101234	FG2	Invertebrate sample from Drosophila suzukii	2593738800	12968694	Illumina HiSeq 4000	PAIRED	WGS		USA:Banks,OR	2016-08-18	Drosophila suzukii	
+SRR13964071	SAMN18101262	DD1	Invertebrate sample from Drosophila sp. (in: flies)	374628000	1248760	Illumina HiSeq 4000	PAIRED	WGS		China:Dandeong	2016-07-14	Drosophila sp. (in: flies)	
+SRR13964072	SAMN18101270	DA5	Invertebrate sample from Drosophila suzukii	3807197100	12690657	Illumina HiSeq 4000	PAIRED	WGS		USA:Davis,CA	2017-07	Drosophila suzukii	
+SRR13964073	SAMN18101269	DA4	Invertebrate sample from Drosophila suzukii	3612006900	12040023	Illumina HiSeq 4000	PAIRED	WGS		USA:Davis,CA	2017-07	Drosophila suzukii	
+SRR13964074	SAMN18101268	DA3	Invertebrate sample from Drosophila suzukii	2278888800	7596296	Illumina HiSeq 4000	PAIRED	WGS		USA:Davis,CA	2017-07	Drosophila suzukii	
+SRR13964088	SAMN18101219	AL1	Invertebrate sample from Drosophila suzukii	1018582000	5092910	Illumina HiSeq 4000	PAIRED	WGS		USA:Wade Lane, Alma,Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964092	SAMN18101242	CH5	Invertebrate sample from Drosophila suzukii	3886784100	12955947	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964093	SAMN18101241	CH4	Invertebrate sample from Drosophila suzukii	3689403600	12298012	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964094	SAMN18101240	CH3	Invertebrate sample from Drosophila suzukii	4356243600	14520812	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964095	SAMN18101239	CH2	Invertebrate sample from Drosophila suzukii	3766318200	12554394	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964101	SAMN18101250	CF5	Invertebrate sample from Drosophila suzukii	5226670200	17422234	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964106	SAMN18101371	BZ5	Invertebrate sample from Drosophila suzukii	1715159800	8575799	Illumina HiSeq 4000	PAIRED	WGS		Brazil:Pelotas,Rio Grande Do Sul	2015-01	Drosophila suzukii	
+SRR13964107	SAMN18101370	BZ4	Invertebrate sample from Drosophila suzukii	1700797800	8503989	Illumina HiSeq 4000	PAIRED	WGS		Brazil:Pelotas,Rio Grande Do Sul	2015-01	Drosophila suzukii	
+SRR13964117	SAMN18101430	WV5	Invertebrate sample from Drosophila suzukii	3636453600	12121512	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2016-07-15	Drosophila suzukii	
+SRR13964120	SAMN18101426	WV2	Invertebrate sample from Drosophila suzukii	2620363200	8734544	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2016-07-15	Drosophila suzukii	
+SRR13964122	SAMN18101440	WP5	Invertebrate sample from Drosophila suzukii	3248394600	16241973	Illumina HiSeq 4000	PAIRED	WGS		USA:Willamette Park-Corvallis,OR	2016-08-19	Drosophila suzukii	
+SRR13964128	SAMN18101435	WA5	Invertebrate sample from Drosophila sp. (in: flies)	3902084400	13006948	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2017-07	Drosophila sp. (in: flies)	
+SRR13964143	SAMN18101421	TW4	Invertebrate sample from Drosophila suzukii	4649578800	15498596	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964145	SAMN18101419	TW2	Invertebrate sample from Drosophila suzukii	2769467100	9231557	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964155	SAMN18101400	SR3	Invertebrate sample from Drosophila suzukii	3012015600	10040052	Illumina HiSeq 4000	PAIRED	WGS		USA:Sidelinger Road,Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964160	SAMN18101353	SQ5	Invertebrate sample from Drosophila suzukii	3321743400	11072478	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964163	SAMN18101350	SQ2	Invertebrate sample from Drosophila suzukii	4625841000	15419470	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964170	SAMN18101384	SN5	Invertebrate sample from Drosophila suzukii	3657656400	12192188	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964172	SAMN18101382	SN3	Invertebrate sample from Drosophila suzukii	3285090900	10950303	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964178	SAMN18101395	SH6	Invertebrate sample from Drosophila suzukii	4447252500	14824175	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964182	SAMN18101392	SH3	Invertebrate sample from Drosophila suzukii	6412037700	21373459	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964184	SAMN18101390	SH1	Invertebrate sample from Drosophila suzukii	5137998000	17126660	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964200	SAMN18101363	OX7	Invertebrate sample from Drosophila suzukii	2802668100	9342227	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964201	SAMN18101362	OX6	Invertebrate sample from Drosophila suzukii	5391394500	17971315	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964206	SAMN18101360	OX2	Invertebrate sample from Drosophila suzukii	3306237900	11020793	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964213	SAMN18101214	AU1	Invertebrate sample from Drosophila suzukii	2966821800	9889406	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-07-22	Drosophila suzukii	
+SRR13964221	SAMN18101319	NW3	Invertebrate sample from Drosophila sp. (in: flies)	2741477700	9138259	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Namwon	2016-06-26	Drosophila sp. (in: flies)	
+SRR13964226	SAMN18101325	NV4	Invertebrate sample from Drosophila suzukii	2847038400	9490128	Illumina HiSeq 4000	PAIRED	WGS		USA:Napavine,WA	2016-08-18	Drosophila suzukii	
+SRR13964228	SAMN18101323	NV2	Invertebrate sample from Drosophila suzukii	2916836100	9722787	Illumina HiSeq 4000	PAIRED	WGS		USA:Napavine,WA	2016-08-18	Drosophila suzukii	
+SRR13964229	SAMN18101322	NV1	Invertebrate sample from Drosophila suzukii	2187733800	7292446	Illumina HiSeq 4000	PAIRED	WGS		USA:Napavine,WA	2016-08-18	Drosophila suzukii	
+SRR13964230	SAMN18101407	NM5	Invertebrate sample from Drosophila suzukii	3596077500	11986925	Illumina HiSeq 4000	PAIRED	WGS		USA:Traverse,MI	2016-08-08	Drosophila suzukii	
+SRR13964231	SAMN18101406	NM4	Invertebrate sample from Drosophila suzukii	3837560100	12791867	Illumina HiSeq 4000	PAIRED	WGS		USA:Traverse,MI	2016-08-08	Drosophila suzukii	
+SRR13964234	SAMN18101403	NM1	Invertebrate sample from Drosophila suzukii	3707327100	12357757	Illumina HiSeq 4000	PAIRED	WGS		USA:Traverse,MI	2016-08-08	Drosophila suzukii	
+SRR13964237	SAMN18101315	MR7	Invertebrate sample from Drosophila suzukii	3066945900	10223153	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964248	SAMN18101305	MH2	Invertebrate sample from Drosophila suzukii	2415713400	8052378	Illumina HiSeq 4000	PAIRED	WGS		USA:Marrs Hill Rd-Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964252	SAMN18101296	LS6	Invertebrate sample from Drosophila suzukii	4374865200	14582884	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964254	SAMN18101294	LS4	Invertebrate sample from Drosophila suzukii	4385055600	14616852	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964256	SAMN18101292	LS2	Invertebrate sample from Drosophila suzukii	4847748300	16159161	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964260	SAMN18101302	LR4	Invertebrate sample from Drosophila suzukii	2603982900	8679943	Illumina HiSeq 4000	PAIRED	WGS		USA:Little Rock,WA	2016-08-18	Drosophila suzukii	
+SRR13964266	SAMN18101283	KS3	Invertebrate sample from Drosophila suzukii	6884758200	22949194	Illumina HiSeq 4000	PAIRED	WGS		USA:Kent,MI	2016-07-21	Drosophila suzukii	
+SRR13964038	SAMN18101275	JP5	Invertebrate sample from Drosophila suzukii	3304141200	11013804	Illumina HiSeq 4000	PAIRED	WGS		Japan:Ehime	2002	Drosophila suzukii	
+SRR13964043	SAMN18101271	JP1	Invertebrate sample from Drosophila suzukii	3261354300	10871181	Illumina HiSeq 4000	PAIRED	WGS		Japan:Ehime	2002	Drosophila suzukii	
+SRR13964044	SAMN18101412	IT5	Invertebrate sample from Drosophila suzukii	1618040200	8090201	Illumina HiSeq 4000	PAIRED	WGS		Italy:Trento,Pergine Valsugana	2014-09/2014-12	Drosophila suzukii	
+SRR13964047	SAMN18101409	IT2	Invertebrate sample from Drosophila suzukii	1147045800	5735229	Illumina HiSeq 4000	PAIRED	WGS		Italy:Trento,Pergine Valsugana	2014-09/2014-12	Drosophila suzukii	
+SRR13964049	SAMN18101333	IR7	Invertebrate sample from Drosophila suzukii	2115068700	7050229	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964050	SAMN18101332	IR6	Invertebrate sample from Drosophila suzukii	2867681400	9558938	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964057	SAMN18101338	HW5	Invertebrate sample from Drosophila suzukii	1908421400	9542107	Illumina HiSeq 4000	PAIRED	WGS		USA:Oahu,HI	2009-02	Drosophila suzukii	
+SRR13964059	SAMN18101336	HW3	Invertebrate sample from Drosophila suzukii	1936486000	9682430	Illumina HiSeq 4000	PAIRED	WGS		USA:Oahu,HI	2009-02	Drosophila suzukii	
+SRR13964063	SAMN18101236	FG4	Invertebrate sample from Drosophila suzukii	941805200	4709026	Illumina HiSeq 4000	PAIRED	WGS		USA:Banks,OR	2016-08-18	Drosophila suzukii	
+SRR13964077	SAMN18101224	AR1	Invertebrate sample from Drosophila suzukii	2185621500	7285405	Illumina HiSeq 4000	PAIRED	WGS		USA:Alma research farm-Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964078	SAMN18101210	AB2	Invertebrate sample from Drosophila suzukii	3142979100	10476597	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-08-02	Drosophila suzukii	
+SRR13964080	SAMN18101266	DA1	Invertebrate sample from Drosophila suzukii	2878387500	9594625	Illumina HiSeq 4000	PAIRED	WGS		USA:Davis,CA	2017-07	Drosophila suzukii	
+SRR13964083	SAMN18101258	CT6	Invertebrate sample from Drosophila suzukii	4058370000	13527900	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964097	SAMN18101253	CF8	Invertebrate sample from Drosophila suzukii	5076705600	16922352	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964098	SAMN18101252	CF7	Invertebrate sample from Drosophila suzukii	3980704200	13269014	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964105	SAMN18101246	CF1	Invertebrate sample from Drosophila suzukii	3356565900	11188553	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964116	SAMN18101339	BL1	Invertebrate sample from Drosophila suzukii	3631230300	12104101	Illumina HiSeq 4000	PAIRED	WGS		USA:Olympia,WA	2016-08-19	Drosophila suzukii	
+SRR13964124	SAMN18101232	BD5	Invertebrate sample from Drosophila suzukii	1657900500	5526335	Illumina HiSeq 4000	PAIRED	WGS		USA:Bazley Dole Farm,Appling county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964129	SAMN18101434	WA4	Invertebrate sample from Drosophila sp. (in: flies)	3669129300	12230431	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2017-07	Drosophila sp. (in: flies)	
+SRR13964133	SAMN18101417	VB5	Invertebrate sample from Drosophila suzukii	2279093100	7596977	Illumina HiSeq 4000	PAIRED	WGS		USA:Van Buren,MI	2016-08-02	Drosophila suzukii	
+SRR13964135	SAMN18101231	BD4	Invertebrate sample from Drosophila suzukii	1720013100	5733377	Illumina HiSeq 4000	PAIRED	WGS		USA:Bazley Dole Farm,Appling county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964136	SAMN18101415	VB3	Invertebrate sample from Drosophila suzukii	2068194000	6893980	Illumina HiSeq 4000	PAIRED	WGS		USA:Van Buren,MI	2016-08-02	Drosophila suzukii	
+SRR13964144	SAMN18101420	TW3	Invertebrate sample from Drosophila suzukii	4688081700	15626939	Illumina HiSeq 4000	PAIRED	WGS		USA:Virginia Beach,VA	2016-05	Drosophila suzukii	
+SRR13964150	SAMN18101206	ST3	Invertebrate sample from Drosophila suzukii	2122145000	10610725	Illumina HiSeq 4000	PAIRED	WGS		USA:53rd Street-Corvallis,OR	2016-08-02	Drosophila suzukii	
+SRR13964154	SAMN18101401	SR4	Invertebrate sample from Drosophila suzukii	3317176200	11057254	Illumina HiSeq 4000	PAIRED	WGS		USA:Sidelinger Road,Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964157	SAMN18101229	BD2	Invertebrate sample from Drosophila suzukii	1966460100	6554867	Illumina HiSeq 4000	PAIRED	WGS		USA:Bazley Dole Farm,Appling county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964158	SAMN18101211	AB3	Invertebrate sample from Drosophila suzukii	3552258300	11840861	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-08-02	Drosophila suzukii	
+SRR13964161	SAMN18101352	SQ4	Invertebrate sample from Drosophila suzukii	4135311900	13784373	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964162	SAMN18101351	SQ3	Invertebrate sample from Drosophila suzukii	5543200800	18477336	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964167	SAMN18101386	SN7	Invertebrate sample from Drosophila suzukii	859408800	2864696	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964168	SAMN18101385	SN6	Invertebrate sample from Drosophila sp. (in: flies)	944284200	3147614	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila sp. (in: flies)	
+SRR13964171	SAMN18101383	SN4	Invertebrate sample from Drosophila suzukii	3543069900	11810233	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964174	SAMN18101389	SN10	Invertebrate sample from Drosophila suzukii	1454752500	4849175	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964179	SAMN18101394	SH5	Invertebrate sample from Drosophila suzukii	5370184200	17900614	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964192	SAMN18101378	PM7	Invertebrate sample from Drosophila suzukii	3610462500	12034875	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964204	SAMN18101365	OX4	Invertebrate sample from Drosophila suzukii	3232221000	10774070	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964209	SAMN18101357	OW4	Invertebrate sample from Drosophila suzukii	1993183200	6643944	Illumina HiSeq 4000	PAIRED	WGS		USA:Ottawa,MI	2016-07-27	Drosophila suzukii	
+SRR13964211	SAMN18101355	OW2	Invertebrate sample from Drosophila suzukii	2211240000	7370800	Illumina HiSeq 4000	PAIRED	WGS		USA:Ottawa,MI	2016-07-27	Drosophila suzukii	
+SRR13964219	SAMN18101321	NW5	Invertebrate sample from Drosophila sp. (in: flies)	4437902700	14793009	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Namwon	2016-06-26	Drosophila sp. (in: flies)	
+SRR13964223	SAMN18101317	NW1	Invertebrate sample from Drosophila sp. (in: flies)	3303774300	11012581	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Namwon	2016-06-26	Drosophila sp. (in: flies)	
+SRR13964224	SAMN18101228	AR5	Invertebrate sample from Drosophila suzukii	2927256900	9757523	Illumina HiSeq 4000	PAIRED	WGS		USA:Alma research farm-Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964227	SAMN18101324	NV3	Invertebrate sample from Drosophila suzukii	2615551800	8718506	Illumina HiSeq 4000	PAIRED	WGS		USA:Napavine,WA	2016-08-18	Drosophila suzukii	
+SRR13964233	SAMN18101404	NM2	Invertebrate sample from Drosophila suzukii	3288554400	10961848	Illumina HiSeq 4000	PAIRED	WGS		USA:Traverse,MI	2016-08-08	Drosophila suzukii	
+SRR13964235	SAMN18101227	AR4	Invertebrate sample from Drosophila suzukii	1882687800	6275626	Illumina HiSeq 4000	PAIRED	WGS		USA:Alma research farm-Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964241	SAMN18101311	MR3	Invertebrate sample from Drosophila suzukii	3744594300	12481981	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964243	SAMN18101309	MR1	Invertebrate sample from Drosophila suzukii	2487326100	8291087	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964249	SAMN18101304	MH1	Invertebrate sample from Drosophila suzukii	3578448300	11928161	Illumina HiSeq 4000	PAIRED	WGS		USA:Marrs Hill Rd-Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964255	SAMN18101293	LS3	Invertebrate sample from Drosophila suzukii	5092731000	16975770	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964262	SAMN18101300	LR2	Invertebrate sample from Drosophila suzukii	3136043400	10453478	Illumina HiSeq 4000	PAIRED	WGS		USA:Little Rock,WA	2016-08-18	Drosophila suzukii	
+SRR13964031	SAMN18101281	KS1	Invertebrate sample from Drosophila suzukii	2881565700	9605219	Illumina HiSeq 4000	PAIRED	WGS		USA:Kent,MI	2016-07-21	Drosophila suzukii	
+SRR13964033	SAMN18101290	KM5	Invertebrate sample from Drosophila sp. (in: flies)	3975147600	13250492	Illumina HiSeq 4000	PAIRED	WGS		China:Kunming,Yunnan	2016-08-01	Drosophila sp. (in: flies)	
+SRR13964037	SAMN18101286	KM1	Invertebrate sample from Drosophila sp. (in: flies)	1641742500	5472475	Illumina HiSeq 4000	PAIRED	WGS		China:Kunming,Yunnan	2016-08-01	Drosophila sp. (in: flies)	
+SRR13964054	SAMN18101329	IR3	Invertebrate sample from Drosophila suzukii	2322875400	7742918	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964055	SAMN18101328	IR2	Invertebrate sample from Drosophila suzukii	3276811500	10922705	Illumina HiSeq 4000	PAIRED	WGS		Ireland:North Dublin	2016-06	Drosophila suzukii	
+SRR13964064	SAMN18101221	AL3	Invertebrate sample from Drosophila suzukii	1811381400	9056907	Illumina HiSeq 4000	PAIRED	WGS		USA:Wade Lane, Alma,Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964068	SAMN18101265	DD4	Invertebrate sample from Drosophila sp. (in: flies)	465684900	1552283	Illumina HiSeq 4000	PAIRED	WGS		China:Dandeong	2016-07-14	Drosophila sp. (in: flies)	
+SRR13964075	SAMN18101220	AL2	Invertebrate sample from Drosophila suzukii	1547164000	7735820	Illumina HiSeq 4000	PAIRED	WGS		USA:Wade Lane, Alma,Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964076	SAMN18101267	DA2	Invertebrate sample from Drosophila suzukii	3075304500	10251015	Illumina HiSeq 4000	PAIRED	WGS		USA:Davis,CA	2017-07	Drosophila suzukii	
+SRR13964084	SAMN18101261	CT5	Invertebrate sample from Drosophila suzukii	2833084500	9443615	Illumina HiSeq 4000	PAIRED	WGS		USA:Clayton,NC	2016-05	Drosophila suzukii	
+SRR13964089	SAMN18101245	CH8	Invertebrate sample from Drosophila suzukii	3238653000	10795510	Illumina HiSeq 4000	PAIRED	WGS		USA:Castle Hayne,NC	2016-06	Drosophila suzukii	
+SRR13964099	SAMN18101213	AB5	Invertebrate sample from Drosophila suzukii	3254659200	10848864	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-08-02	Drosophila suzukii	
+SRR13964100	SAMN18101251	CF6	Invertebrate sample from Drosophila suzukii	4431126300	14770421	Illumina HiSeq 4000	PAIRED	WGS		USA:Cherry Farm,NC	2016-07	Drosophila suzukii	
+SRR13964108	SAMN18101369	BZ3	Invertebrate sample from Drosophila suzukii	1568546600	7842733	Illumina HiSeq 4000	PAIRED	WGS		Brazil:Pelotas,Rio Grande Do Sul	2015-01	Drosophila suzukii	
+SRR13964115	SAMN18101343	BL2	Invertebrate sample from Drosophila suzukii	3283329000	10944430	Illumina HiSeq 4000	PAIRED	WGS		USA:Olympia,WA	2016-08-19	Drosophila suzukii	
+SRR13964121	SAMN18101427	WV1	Invertebrate sample from Drosophila suzukii	4275221100	14250737	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2016-07-15	Drosophila suzukii	
+SRR13964125	SAMN18101438	WP3	Invertebrate sample from Drosophila suzukii	1778282600	8891413	Illumina HiSeq 4000	PAIRED	WGS		USA:Willamette Park-Corvallis,OR	2016-08-19	Drosophila suzukii	
+SRR13964126	SAMN18101437	WP2	Invertebrate sample from Drosophila suzukii	1807235600	9036178	Illumina HiSeq 4000	PAIRED	WGS		USA:Willamette Park-Corvallis,OR	2016-08-19	Drosophila suzukii	
+SRR13964127	SAMN18101436	WP1	Invertebrate sample from Drosophila suzukii	3666908800	18334544	Illumina HiSeq 4000	PAIRED	WGS		USA:Willamette Park-Corvallis,OR	2016-08-19	Drosophila suzukii	
+SRR13964131	SAMN18101432	WA2	Invertebrate sample from Drosophila sp. (in: flies)	1110270900	3700903	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2017-07	Drosophila sp. (in: flies)	
+SRR13964132	SAMN18101431	WA1	Invertebrate sample from Drosophila sp. (in: flies)	5041414200	16804714	Illumina HiSeq 4000	PAIRED	WGS		USA:Watsonville,CA	2017-07	Drosophila sp. (in: flies)	
+SRR13964138	SAMN18101413	VB1	Invertebrate sample from Drosophila suzukii	2405103900	8017013	Illumina HiSeq 4000	PAIRED	WGS		USA:Van Buren,MI	2016-08-02	Drosophila suzukii	
+SRR13964146	SAMN18101230	BD3	Invertebrate sample from Drosophila suzukii	1044899400	3482998	Illumina HiSeq 4000	PAIRED	WGS		USA:Bazley Dole Farm,Appling county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964148	SAMN18101208	ST5	Invertebrate sample from Drosophila suzukii	1233378600	6166893	Illumina HiSeq 4000	PAIRED	WGS		USA:53rd Street-Corvallis,OR	2016-08-02	Drosophila suzukii	
+SRR13964153	SAMN18101402	SR5	Invertebrate sample from Drosophila suzukii	2998236600	9994122	Illumina HiSeq 4000	PAIRED	WGS		USA:Sidelinger Road,Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964159	SAMN18101398	SR1	Invertebrate sample from Drosophila suzukii	2779409700	9264699	Illumina HiSeq 4000	PAIRED	WGS		USA:Sidelinger Road,Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964169	SAMN18101218	AU5	Invertebrate sample from Drosophila suzukii	3815380500	12717935	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-07-22	Drosophila suzukii	
+SRR13964175	SAMN18101380	SN1	Invertebrate sample from Drosophila suzukii	2465081700	8216939	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Sancheong	2016-06-27	Drosophila suzukii	
+SRR13964180	SAMN18101217	AU4	Invertebrate sample from Drosophila suzukii	4437798600	14792662	Illumina HiSeq 4000	PAIRED	WGS		USA:Allegan,MI	2016-07-22	Drosophila suzukii	
+SRR13964183	SAMN18101391	SH2	Invertebrate sample from Drosophila suzukii	4886962500	16289875	Illumina HiSeq 4000	PAIRED	WGS		USA:Sandhills,NC	2016-06	Drosophila suzukii	
+SRR13964188	SAMN18101345	RP2	Invertebrate sample from Drosophila suzukii	4131531000	13771770	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964189	SAMN18101344	RP1	Invertebrate sample from Drosophila suzukii	3827561700	12758539	Illumina HiSeq 4000	PAIRED	WGS		USA:Ontario county,NY	2016-08	Drosophila suzukii	
+SRR13964190	SAMN18101379	PM8	Invertebrate sample from Drosophila suzukii	5641009200	18803364	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964193	SAMN18101377	PM6	Invertebrate sample from Drosophila suzukii	5172498900	17241663	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964194	SAMN18101376	PM5	Invertebrate sample from Drosophila suzukii	5107046700	17023489	Illumina HiSeq 4000	PAIRED	WGS		USA:Piedmont,NC	2016-06	Drosophila suzukii	
+SRR13964199	SAMN18101364	OX8	Invertebrate sample from Drosophila suzukii	4572810900	15242703	Illumina HiSeq 4000	PAIRED	WGS		USA:Oxford,NC	2016-06	Drosophila suzukii	
+SRR13964210	SAMN18101356	OW3	Invertebrate sample from Drosophila suzukii	2139531900	7131773	Illumina HiSeq 4000	PAIRED	WGS		USA:Ottawa,MI	2016-07-27	Drosophila suzukii	
+SRR13964212	SAMN18101354	OW1	Invertebrate sample from Drosophila suzukii	3466765500	11555885	Illumina HiSeq 4000	PAIRED	WGS		USA:Ottawa,MI	2016-07-27	Drosophila suzukii	
+SRR13964214	SAMN18101280	NY5	Invertebrate sample from Drosophila suzukii	2096460200	10482301	Illumina HiSeq 4000	PAIRED	WGS		USA:Geneva,New York	2016-08-01/2016-09-01	Drosophila suzukii	
+SRR13964215	SAMN18101279	NY4	Invertebrate sample from Drosophila suzukii	2151564800	10757824	Illumina HiSeq 4000	PAIRED	WGS		USA:Geneva,New York	2016-08-01/2016-09-01	Drosophila suzukii	
+SRR13964216	SAMN18101278	NY3	Invertebrate sample from Drosophila suzukii	1972023600	9860118	Illumina HiSeq 4000	PAIRED	WGS		USA:Geneva,New York	2016-08-01/2016-09-01	Drosophila suzukii	
+SRR13964217	SAMN18101277	NY2	Invertebrate sample from Drosophila suzukii	2214760600	11073803	Illumina HiSeq 4000	PAIRED	WGS		USA:Geneva,New York	2016-08-01/2016-09-01	Drosophila suzukii	
+SRR13964220	SAMN18101320	NW4	Invertebrate sample from Drosophila sp. (in: flies)	2478141300	8260471	Illumina HiSeq 4000	PAIRED	WGS		South Korea:Namwon	2016-06-26	Drosophila sp. (in: flies)	
+SRR13964242	SAMN18101310	MR2	Invertebrate sample from Drosophila suzukii	3670463700	12234879	Illumina HiSeq 4000	PAIRED	WGS		USA:Mills River,NC	2016-07	Drosophila suzukii	
+SRR13964244	SAMN18101308	MH5	Invertebrate sample from Drosophila suzukii	2721759000	9072530	Illumina HiSeq 4000	PAIRED	WGS		USA:Marrs Hill Rd-Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964245	SAMN18101307	MH4	Invertebrate sample from Drosophila suzukii	2102015100	7006717	Illumina HiSeq 4000	PAIRED	WGS		USA:Marrs Hill Rd-Union,ME	2016-08-17/2016-08-29	Drosophila suzukii	
+SRR13964253	SAMN18101295	LS5	Invertebrate sample from Drosophila suzukii	4217991000	14059970	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964257	SAMN18101225	AR2	Invertebrate sample from Drosophila suzukii	2714440500	9048135	Illumina HiSeq 4000	PAIRED	WGS		USA:Alma research farm-Bacon county,GA	2016-07-18/2016-08-10	Drosophila suzukii	
+SRR13964258	SAMN18101291	LS1	Invertebrate sample from Drosophila suzukii	4713135900	15710453	Illumina HiSeq 4000	PAIRED	WGS		USA:Laurel Springs,NC	2016-06	Drosophila suzukii	
+SRR13964263	SAMN18101299	LR1	Invertebrate sample from Drosophila suzukii	2971511400	9905038	Illumina HiSeq 4000	PAIRED	WGS		USA:Little Rock,WA	2016-08-18	Drosophila suzukii	
